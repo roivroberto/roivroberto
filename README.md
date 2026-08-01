@@ -27,8 +27,6 @@ Co-built a hybrid quantum-classical portfolio optimizer balancing return, risk, 
 ## More public projects
 
 - [Qu-Alz](https://github.com/roivroberto/Qu-Alz) - MRI processing, stage classification, and quantum-derived entropy features; first runner-up at SEA Quantathon 2025 and later presented at ASEAN IVO Forum 2025.
-- [Oxide](https://github.com/roivroberto/Oxide) - a standalone Windows IDE for RLox.
-- [Komorebi](https://github.com/roivroberto/komorebi-mvp) - a local-first Japanese reading prototype for JLPT N4-to-N3 learners.
 - [MedRec Sentinel](https://github.com/roivroberto/medrec-sentinel) - an audit-first medication reconciliation prototype for discharge review.
 - [Sabay Publish](https://github.com/roivroberto/sabay-publish) - a bilingual English-Filipino editorial workflow.
 
