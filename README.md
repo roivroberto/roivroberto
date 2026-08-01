@@ -34,4 +34,6 @@ What a push-to-talk prototype taught me about testing the parts a polished inter
 
 I run [RVCO](https://rvco.dev), an independent software practice focused on software recovery, internal tools, automation, and custom systems.
 
+Outside work, I'm unusually good at Minesweeper.
+
 [Email](mailto:roivroberto@gmail.com) · [LinkedIn](https://www.linkedin.com/in/roivroberto/) · [Portfolio](https://roiroberto.vercel.app)
