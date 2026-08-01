@@ -2,7 +2,7 @@
 
 I work across software engineering, research, and product development.
 
-My recent work includes realtime software, applied AI, quantum computing, and systems that connect software with the physical world.
+My recent work includes real-time software, applied AI, quantum computing, and systems that connect software with the physical world.
 
 [Portfolio](https://roiroberto.vercel.app) · [Writing](https://roiroberto.vercel.app/writing/) · [About](https://roiroberto.vercel.app/about/) · [LinkedIn](https://www.linkedin.com/in/roivroberto/)
 
