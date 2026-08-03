@@ -32,6 +32,10 @@ Co-built a hybrid quantum-classical portfolio optimizer balancing return, risk, 
 
 ## Writing
 
+### [The price of the frontier](https://roiroberto.vercel.app/writing/the-price-of-the-frontier/)
+
+Frontier prices are falling as open weights improve. The competition is moving into the products and infrastructure around the models.
+
 ### [The next bottleneck](https://roiroberto.vercel.app/writing/the-next-bottleneck/)
 
 AI can make code cheaper to produce. That leaves teams with more to choose, review, and maintain.
