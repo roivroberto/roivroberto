@@ -32,9 +32,13 @@ Co-built a hybrid quantum-classical portfolio optimizer balancing return, risk, 
 
 ## Writing
 
-### [When a working demo isn't enough](https://roiroberto.vercel.app/writing/when-a-working-demo-isnt-enough/)
+### [The next bottleneck](https://roiroberto.vercel.app/writing/the-next-bottleneck/)
 
-What a push-to-talk prototype taught me about testing the parts a polished interface cannot show.
+AI can make code cheaper to produce. That leaves teams with more to choose, review, and maintain.
+
+### [What a working demo cannot show](https://roiroberto.vercel.app/writing/what-a-working-demo-cannot-show/)
+
+What a push-to-talk prototype taught me about separating interface behavior, media delivery, and physical checks.
 
 ## Elsewhere
 
