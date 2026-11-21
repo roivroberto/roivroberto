@@ -2,7 +2,7 @@
 
 I build AI agents for the work businesses run on.
 
-I'm a software engineer in Manila. I'm finishing a BS/MS in Computer Science at De La Salle University (August 2027) and work mostly in Python and TypeScript.
+I'm a software engineer in Manila. I'm finishing a BS/MS in Computer Science at De La Salle University (expected August 2027) and work mostly in Python and TypeScript.
 
 [Portfolio](https://roiroberto.com) · [Writing](https://roiroberto.com/writing/) · [About](https://roiroberto.com/about/) · [LinkedIn](https://www.linkedin.com/in/roivroberto/)
 
@@ -10,11 +10,11 @@ I'm a software engineer in Manila. I'm finishing a BS/MS in Computer Science at 
 
 ### [Fylo](https://github.com/roivroberto/fylo-support-intelligence)
 
-Co-built a support platform where an AI agent sorts incoming email, drafts replies, and routes tickets by skills and workload. Low-confidence cases go to a person, and leads can change the routing rules.
+Co-built a support platform. Gemini classifies incoming email and drafts replies, and a routing engine assigns tickets by skills and workload. Low-confidence cases go to a person, and leads can adjust the routing thresholds.
 
 ### [MedRec Sentinel](https://github.com/roivroberto/medrec-sentinel)
 
-Built solo for the MedGemma Impact Challenge. A model reads a discharge note, explicit rules flag medication risks, and a pharmacist makes the final call.
+Built solo for the MedGemma Impact Challenge. A model reads a discharge note, explicit rules flag medication risks, and a clinician or pharmacist makes the final call.
 
 ### [Push-to-talk command platform](https://roiroberto.com/work/mission-critical-command-platform/)
 
@@ -26,7 +26,7 @@ Co-built a portfolio optimizer that balances return, risk, diversification, and 
 
 ## More public projects
 
-- [Qu-Alz](https://github.com/roivroberto/Qu-Alz) - MRI processing and stage classification with an entropy-based score; first runner-up at SEA Quantathon 2025 and later presented at ASEAN IVO Forum 2025.
+- [Qu-Alz](https://github.com/roivroberto/Qu-Alz) - a research prototype for MRI processing and stage classification with an entropy-based score; first runner-up at SEA Quantathon 2025, with a paper accepted at ASEAN IVO Forum 2025.
 - [Sabay Publish](https://github.com/roivroberto/sabay-publish) - a bilingual English-Filipino editorial workflow.
 
 ## Writing
