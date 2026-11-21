@@ -16,7 +16,7 @@ Co-built a support platform where an AI agent sorts incoming email, drafts repli
 
 Built solo for the MedGemma Impact Challenge. A model reads a discharge note, explicit rules flag medication risks, and a pharmacist makes the final call.
 
-### [Push-to-talk command platform (client unnamed)](https://roiroberto.com/work/mission-critical-command-platform/)
+### [Push-to-talk command platform](https://roiroberto.com/work/mission-critical-command-platform/)
 
 With one partner, I built the proof of concept for a client's push-to-talk app: browser push-to-talk, live audio and video, a dispatcher console, SOS, location, and device monitoring. I'm now its product and technology lead for the full build, with a team of 10.
 
