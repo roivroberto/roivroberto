@@ -26,7 +26,7 @@ Co-built a portfolio optimizer that balances return, risk, diversification, and 
 
 ## More public projects
 
-- [Qu-Alz](https://github.com/roivroberto/Qu-Alz) - a research prototype for MRI processing and stage classification with an entropy-based score; first runner-up at SEA Quantathon 2025, with a paper accepted at ASEAN IVO Forum 2025.
+- [Qu-Alz](https://github.com/roivroberto/Qu-Alz) - a research prototype for MRI processing and stage classification with an entropy-based score; first runner-up at SEA Quantathon 2025, and later presented at ASEAN IVO Forum 2025.
 - [Sabay Publish](https://github.com/roivroberto/sabay-publish) - a bilingual English-Filipino editorial workflow.
 
 ## Writing
