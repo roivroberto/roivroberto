@@ -20,12 +20,13 @@ Built solo for the MedGemma Impact Challenge. A model reads a discharge note, ex
 
 With one partner, I built the proof of concept for a client's push-to-talk app: browser push-to-talk, live audio and video, a dispatcher console, SOS, location, and device monitoring. I'm now its product and technology lead for the full build, with a team of 10.
 
-### [Qantara](https://roiroberto.com/work/qantara/)
+### [Flood control red flags](https://github.com/roivroberto/flood-red-flags)
 
-Co-built a portfolio optimizer that balances return, risk, diversification, and ESG scores. Won the Portfolio Optimization challenge and placed third overall at the 2025 GenQ Hackathon in Singapore. [Source](https://github.com/roivroberto/quantum-sustainable-investments)
+A test of whether public contract data finds the flood control projects Philippine auditors named. Rules and fitted models both fail to beat a sort by contract size at the top 50. [Explorer](https://roivroberto.github.io/flood-red-flags/)
 
 ## More public projects
 
+- [Qantara](https://github.com/roivroberto/quantum-sustainable-investments) - portfolio optimizer comparing QAOA with a classical model; won the Portfolio Optimization challenge and placed third overall at the 2025 GenQ Hackathon.
 - [Qu-Alz](https://github.com/roivroberto/Qu-Alz) - a research prototype for MRI processing and stage classification with an entropy-based score; first runner-up at SEA Quantathon 2025, and later presented at ASEAN IVO Forum 2025.
 - [Sabay Publish](https://github.com/roivroberto/sabay-publish) - a bilingual English-Filipino editorial workflow.
 
