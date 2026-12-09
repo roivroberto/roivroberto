@@ -22,7 +22,7 @@ With one partner, I built the proof of concept for a client's push-to-talk app: 
 
 ### [Flood control red flags](https://github.com/roivroberto/flood-red-flags)
 
-A test of whether red flags built from public contract data find the flood control projects Philippine auditors named. They did no better than starting with the biggest contracts, across 860 projects in one district. [Explorer](https://roivroberto.github.io/flood-red-flags/)
+A test of whether rules and models built on public contract data find the flood control projects Philippine auditors named. They did no better than starting with the biggest contracts, across 860 projects in one district. [Explorer](https://roivroberto.github.io/flood-red-flags/)
 
 ## More public projects
 
